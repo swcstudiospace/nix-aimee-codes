@@ -8,7 +8,7 @@
       systems = [ "x86_64-linux" "aarch64-linux" "x86_64-darwin" "aarch64-darwin" ];
       forAllSystems = nixpkgs.lib.genAttrs systems;
 
-      version = "0.0.0";
+      version = "0.1.0";
       repo = "swcstudiospace/aimeecodes";
 
       targets = {
@@ -21,10 +21,10 @@
       # Zero hashes are bootstrap placeholders; update-flake.sh fills them
       # from the published release assets on the first tag.
       hashes = {
-        x86_64-linux = "0000000000000000000000000000000000000000000000000000000000000000";
-        aarch64-linux = "0000000000000000000000000000000000000000000000000000000000000000";
-        x86_64-darwin = "0000000000000000000000000000000000000000000000000000000000000000";
-        aarch64-darwin = "0000000000000000000000000000000000000000000000000000000000000000";
+        x86_64-linux = "8b8898c6984585fdeb07cd1bd9fa8befed1a7c6201f96434bc8f9c91e0674983";
+        aarch64-linux = "dbd5f3799d879d957e4e84372c33aa3c1466ef8b047aea29eb472fc4dce1b4fc";
+        x86_64-darwin = "fdc2dc4089b4250884c6f2209a01618d736081d81e98781b8ec671f3cd4ab3df";
+        aarch64-darwin = "6d4fa9089424eb266b0851956926d95adb7ad5f358ddb9f1b3453a94c6dfdf06";
       };
     in
     {
